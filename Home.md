@@ -9,4 +9,15 @@ This package serves the following purposes -
  * Get list of dead parcels in parcel database 
 2. Getting parcel profile (parcel history) of a parcel
 
+File structure of package:
+* cadastre                              - Folder contains python modules
+ * parcel_database.py 
+ * parcel_subdivision_register.py
+ * register_and_database.py
+
+* conversion
+ * construct_path.py
+* venv
+
+
  
